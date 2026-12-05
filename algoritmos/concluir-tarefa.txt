@@ -1,0 +1,15 @@
+ALGORITMO: CONCLUIR TAREFA
+
+Início
+
+Escrever "Digite o nome da tarefa:"
+Ler nomeTarefa
+
+Se nomeTarefa existir na lista então
+    Marcar tarefa como concluída.
+    Escrever "Tarefa concluída com sucesso!"
+Senão
+    Escrever "Tarefa não encontrada."
+FimSe
+
+Fim
