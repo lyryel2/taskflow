@@ -1,7 +1,5 @@
 Início
 
-Criar uma lista de tarefas vazia.
-
 Escrever "Digite o nome da tarefa:"
 Ler nomeTarefa
 
