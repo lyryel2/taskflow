@@ -1,14 +1,65 @@
- TaskFlow é um projeto de organização e gestão de tarefas.
+# ⭐ TaskFlow
 
- Objetivo
-Permitir adicionar, organizar e concluir tarefas de forma simples.
+## 📌 Descrição do projeto
 
- Funcionalidades
- Adicionar tarefas.
- Verificar se o nome da tarefa foi preenchido.
- Concluir tarefas existentes.
+O TaskFlow é uma aplicação Web de organização e gestão de tarefas (To-Do List), desenvolvida no âmbito do projeto integrador do curso Técnico de Programação Fullstack.
 
- Conteúdos desta primeira etapa
- Algoritmo para adicionar tarefa.
- Algoritmo para concluir tarefa.
- Fluxograma do algoritmo Adicionar tarefa.
+## 🎯 Objetivo
+
+Desenvolver a estrutura HTML de uma aplicação de gestão de tarefas, permitindo representar as operações fundamentais de um CRUD.
+
+## 🚀 Funcionalidades
+
+- **Create:** criar novas tarefas.
+- **Read:** consultar tarefas existentes.
+- **Update:** editar tarefas e alterar o seu estado.
+- **Delete:** eliminar tarefas.
+
+## 📋 Estrutura da aplicação
+
+A aplicação apresenta:
+
+- Cabeçalho com o nome TaskFlow.
+- Menu de navegação.
+- Formulário para adicionar tarefas.
+- Campo para título e descrição.
+- Campo para data limite.
+- Seleção de prioridade.
+- Lista de tarefas.
+- Botões para editar, concluir e eliminar tarefas.
+- Rodapé.
+
+## 📚 Desenvolvimento do Módulo 2
+
+Nesta etapa foi desenvolvida a estrutura HTML da aplicação, aplicando os conhecimentos adquiridos sobre:
+
+- Estrutura base do HTML.
+- Elementos semânticos.
+- Formulários e campos de entrada.
+- Etiquetas (labels).
+- Listas e organização de conteúdo.
+- Acessibilidade e boas práticas.
+
+As operações CRUD estão representadas na interface, mas ainda não possuem funcionamento, conforme solicitado nesta etapa.
+
+## 🛠️ Tecnologias e ferramentas utilizadas
+
+- HTML5
+- Git
+- GitHub
+- Visual Studio Code
+
+## 🌐 Como visualizar a aplicação
+
+1. Abrir o repositório TaskFlow no GitHub.
+2. Abrir o ficheiro `index.html`.
+3. Descarregar o ficheiro.
+4. Abrir o ficheiro num navegador Web.
+
+## 📌 Próximas etapas
+
+Nos módulos seguintes, o projeto poderá receber estilos CSS, funcionalidades JavaScript e implementação das operações CRUD.
+
+---
+
+**Projeto TaskFlow — Módulo 2**
