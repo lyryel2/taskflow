@@ -1,21 +1,21 @@
-# ⭐ TaskFlow
+#  TaskFlow
 
-## 📌 Descrição do projeto
+##  Descrição do projeto
 
 O TaskFlow é uma aplicação Web de organização e gestão de tarefas (To-Do List), desenvolvida no âmbito do projeto integrador do curso Técnico de Programação Fullstack.
 
-## 🎯 Objetivo
+##  Objetivo
 
 Desenvolver a estrutura HTML de uma aplicação de gestão de tarefas, permitindo representar as operações fundamentais de um CRUD.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
 - **Create:** criar novas tarefas.
 - **Read:** consultar tarefas existentes.
 - **Update:** editar tarefas e alterar o seu estado.
 - **Delete:** eliminar tarefas.
 
-## 📋 Estrutura da aplicação
+##  Estrutura da aplicação
 
 A aplicação apresenta:
 
@@ -29,7 +29,7 @@ A aplicação apresenta:
 - Botões para editar, concluir e eliminar tarefas.
 - Rodapé.
 
-## 📚 Desenvolvimento do Módulo 2
+##  Desenvolvimento do Módulo 2
 
 Nesta etapa foi desenvolvida a estrutura HTML da aplicação, aplicando os conhecimentos adquiridos sobre:
 
@@ -42,24 +42,30 @@ Nesta etapa foi desenvolvida a estrutura HTML da aplicação, aplicando os conhe
 
 As operações CRUD estão representadas na interface, mas ainda não possuem funcionamento, conforme solicitado nesta etapa.
 
-## 🛠️ Tecnologias e ferramentas utilizadas
+##  Tecnologias e ferramentas utilizadas
 
 - HTML5
 - Git
 - GitHub
 - Visual Studio Code
 
-## 🌐 Como visualizar a aplicação
+##  Como visualizar a aplicação
 
-1. Abrir o repositório TaskFlow no GitHub.
-2. Abrir o ficheiro `index.html`.
-3. Descarregar o ficheiro.
-4. Abrir o ficheiro num navegador Web.
+A aplicação está publicada através do GitHub Pages.
 
-## 📌 Próximas etapas
+**Aceder ao TaskFlow:**
+
+https://lyryel2.github.io/taskflow/
+
+**Repositório GitHub:**
+
+https://github.com/lyryel2/taskflow
+
+##  Próximas etapas
 
 Nos módulos seguintes, o projeto poderá receber estilos CSS, funcionalidades JavaScript e implementação das operações CRUD.
 
 ---
 
 **Projeto TaskFlow — Módulo 2**
+https://lyryel2.github.io/taskflow/
