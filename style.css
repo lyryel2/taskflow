@@ -240,3 +240,8 @@ footer {
         transition: none !important;
     }
 }
+@media (min-width: 768px) {
+    #adicionar {
+        grid-column: 1 / -1;
+    }
+}
